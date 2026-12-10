@@ -7,7 +7,7 @@
 <br/>
 <br/>
 
-# 🗺️ CodeMap
+# 🗺️ MargiMap
 
 ### Seu guia de estudos para programadores juniores
 
